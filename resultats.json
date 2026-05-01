@@ -1,0 +1,78 @@
+[
+  {
+    "client_id": "Alice",
+    "moyenne": 16.29,
+    "date": "2026-03-31T16:07:24.217173",
+    "timestamp": 1774969644,
+    "notes": [
+      {
+        "module": "Programmation Python",
+        "valeur": 16.5,
+        "type_note": "TP",
+        "coefficient": 3.0
+      },
+      {
+        "module": "Algorithmique Avancée",
+        "valeur": 18.0,
+        "type_note": "Devoir",
+        "coefficient": 4.0
+      },
+      {
+        "module": "Base de données",
+        "valeur": 14.0,
+        "type_note": "Examen",
+        "coefficient": 3.0
+      },
+      {
+        "module": "Réseaux et Sécurité",
+        "valeur": 15.0,
+        "type_note": "TP",
+        "coefficient": 2.0
+      },
+      {
+        "module": "Développement Web",
+        "valeur": 17.5,
+        "type_note": "Devoir",
+        "coefficient": 3.0
+      }
+    ]
+  },
+  {
+    "client_id": "Bob",
+    "moyenne": 15.81,
+    "date": "2026-03-31T16:07:47.190046",
+    "timestamp": 1774969667,
+    "notes": [
+      {
+        "module": "Analyse Mathématique",
+        "valeur": 17.5,
+        "type_note": "Examen",
+        "coefficient": 4.0
+      },
+      {
+        "module": "Algèbre Linéaire",
+        "valeur": 15.0,
+        "type_note": "Devoir",
+        "coefficient": 3.0
+      },
+      {
+        "module": "Statistiques et Probabilités",
+        "valeur": 14.5,
+        "type_note": "TP",
+        "coefficient": 2.0
+      },
+      {
+        "module": "Géométrie Différentielle",
+        "valeur": 16.0,
+        "type_note": "Examen",
+        "coefficient": 3.0
+      },
+      {
+        "module": "Équations Différentielles",
+        "valeur": 13.0,
+        "type_note": "Devoir",
+        "coefficient": 2.0
+      }
+    ]
+  }
+]
